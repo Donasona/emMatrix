@@ -1,0 +1,70 @@
+
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>emMatrix</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container-fluid ">
+
+    <button class="btn btn-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+      <i class="bi bi-list"></i> 
+</button><a class="navbar-brand " href="#" m> emMatrix</a>
+      <i class="bi bi-bell-fill text-white ms-auto"></i></div>
+      
+<div class="offcanvas offcanvas-start bg-dark text-light" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+<div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="staticBackdropLabel"> emMatrix</h5>
+    <button type="button" class="btn-close white-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="text-center">
+    <div class="profile-icon"></div>
+    <p>@dona paul</p></div>
+
+    <a href="./employee_list.html"><i class="bi bi-list"></i> Employee List</a>
+    <a href="./empoyee_details.html"><i class="bi bi-people-fill"></i> Employee Details</a>
+    <a href="./employee_add.html"><i class="bi bi-plus-circle"></i> Employee Add</a>
+    <a href="./employee_edit.html"><i class="bi bi-pencil-square"></i> Employee Edit</a>
+    <a href="./index.html"><i class="bi bi-box-arrow-left"></i> Logout</a>
+
+</div>
+</nav>
+
+<div class="container mt-4">
+<h3>Edit Employee</h3>
+
+  <form>
+    <div class="mb-3">
+      <label for="empName" class="form-label">Name</label>
+      <input type="text" class="form-control" id="empName" value="Arjun Menon">
+    </div>
+    <div class="mb-3">
+      <label for="empDept" class="form-label">Department</label>
+      <input type="text" class="form-control" id="empDept" value="HR">
+    </div>
+    <div class="mb-3">
+      <label for="empSalary" class="form-label">Salary</label>
+      <input type="number" class="form-control" id="empSalary" value="45000">
+    </div>
+    <div class="mb-3">
+      <label for="empLocation" class="form-label">Location</label>
+      <input type="text" class="form-control" id="empLocation" value="Kochi">
+    </div>
+    <div class="mb-3">
+        <label for="empPhoto" class="form-label">Profile Picture</label>
+      <input type="file" class="form-control" id="empPhoto">
+    </div>
+    <button type="submit" class="btn btn-dark">Save Changes</button>
+    <a href="./employee_list.html" class="btn btn-secondary">Back to List</a>
+  </form>
+</div>
+</body>
+</html>

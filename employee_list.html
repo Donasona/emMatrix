@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>emMatrix</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container-fluid ">
+
+    <button class="btn btn-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+      <i class="bi bi-list"></i> 
+</button><a class="navbar-brand " href="#" m> emMatrix</a>
+    <!-- <div class="container-fluid"><a class="navbar-brand" href="#">Employee Manager</a> -->
+      <i class="bi bi-bell-fill text-white ms-auto"></i></div>
+      
+<div class="offcanvas offcanvas-start bg-dark text-light" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+<div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="staticBackdropLabel"> emMatrix</h5>
+    <button type="button" class="btn-close white-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="text-center">
+    <div class="profile-icon"></div>
+    <p>@dona paul</p></div>
+
+    <a href="./employee_list.html"><i class="bi bi-list"></i> Employee List</a>
+    <a href="./empoyee_details.html"><i class="bi bi-people-fill"></i> Employee Details</a>
+    <a href="./employee_add.html"><i class="bi bi-plus-circle"></i> Employee Add</a>
+    <a href="./employee_edit.html"><i class="bi bi-pencil-square"></i> Employee Edit</a>
+    <a href="./index.html"><i class="bi bi-box-arrow-left"></i> Logout</a>
+
+  </div>
+  </nav>
+
+
+  <!-- employee list -->
+  <div class="container">
+    <h3 class="mt-3">Employee List</h3>
+    <div class="table-responsive">
+    <table class="table table-bordered table-hover mt-3">
+      <thead class="table-dark">
+    <tr>
+       <th>ID</th>
+       <th>Profile</th>
+       <th>Name</th>
+       <th>Department</th>
+       <th>Salary</th>
+       <th>Location</th>
+       <th>Actions</th>
+    </tr>
+      </thead>
+      <body>
+       <tr>
+          <td>1</td>
+          <td><img src="./images/emp11.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Arjun Menon</td>
+          <td>HR</td>
+          <td>₹45,000</td>
+          <td>Kochi</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td><img src="./images/emp2.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Anjali Raj</td>
+          <td>Finance</td>
+          <td>₹55,000</td>
+          <td>Kochi</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td><img src="./images/emp3.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>John</td>
+          <td>Marketing</td>
+          <td>₹48,000</td>
+          <td>Chennai</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+         <tr>
+          <td>4</td>
+          <td><img src="./images/emp8.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Ajay Varma</td>
+          <td>Finance</td>
+          <td>₹55,000</td>
+          <td>Chennai</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td><img src="./images/emp4.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Meera Joseph </td>
+          <td>Sales</td>
+          <td>₹50,000</td>
+          <td>Chennai</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>6</td>
+          <td><img src="./images/emp6.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Priya Das</td>
+          <td>IT</td>
+          <td>$60,000</td>
+          <td>Mumbai</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+       <tr>
+          <td>7</td>
+          <td><img src="./images/emp7.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Nikhila Thomas</td>
+          <td>Customer Support</td>
+          <td>₹45,000</td>
+          <td>Mumbai</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>8</td>
+          <td><img src="./images/emp5.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Vivek Kumar</td>
+          <td>Operations</td>
+          <td>₹50,000</td>
+          <td>Pune</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>9</td>
+          <td><img src="./images/emp9.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Deepa Raj </td>
+          <td>Legal</td>
+          <td>₹58,000</td>
+          <td>Pune</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>10</td>
+          <td><img src="./images/emp10.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Sneha Reddy</td>
+          <td>HR</td>
+          <td>₹49,000</td>
+          <td>Bengaluru</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+
+         <tr>
+          <td>11</td>
+          <td><img src="./images/emp1.jpg" width="40" height="40" class="rounded-circle img-fluid"></td>
+          <td>Anusree</td>
+          <td>IT</td>
+          <td>₹55,000</td>
+          <td>Bengaluru</td>
+          <td>
+            <a href="./empoyee_details.html" class="btn btn-info btn-sm">View</a>
+            <a href="./employee_edit.html" class="btn btn-warning btn-sm">Edit</a>
+            <button class="btn btn-danger btn-sm">Delete</button>
+          </td>
+        </tr>
+      </body>
+    </table>
+    </div>
+  </div>
+</body>
+</html>

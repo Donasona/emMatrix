@@ -1,0 +1,35 @@
+ body {
+      background-color:#2f2f2f;
+    }
+
+
+.btn-close.white-close {
+    filter: invert(1);
+  }
+
+    .offcanvas a {
+      color: white;
+      padding: 12px 20px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .offcanvas a:hover {
+      background-color: #444;
+      color:cadetblue;
+    } 
+    
+
+    .profile-icon {
+      width: 80px;
+      height: 80px;
+      background: url(./images/imgg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+      border-radius: 50%;
+      margin: 20px auto 5px;
+    }
+
+
+
+   
